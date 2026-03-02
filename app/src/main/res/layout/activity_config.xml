@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFF0F8">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Kawaii Widget" android:textSize="26sp" android:textStyle="bold"
+            android:textColor="#FF1493" android:gravity="center" android:layout_marginBottom="16dp"/>
+        <LinearLayout android:id="@+id/prev_card" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:gravity="center" android:padding="16dp" android:background="@drawable/cbg"
+            android:layout_marginBottom="16dp">
+            <ImageView android:id="@+id/prev_img" android:layout_width="100dp"
+                android:layout_height="100dp" android:scaleType="fitCenter"/>
+            <TextView android:id="@+id/prev_name" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Hello Kitty"
+                android:textSize="12sp" android:textColor="#FF69B4" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Karakter Sec" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#CC0066" android:layout_marginBottom="8dp"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/char_rv"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Kendi Fotografin" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#CC0066" android:layout_marginBottom="8dp"/>
+        <Button android:id="@+id/btn_photo" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="Galeriden Sec"
+            android:backgroundTint="#FF69B4" android:textColor="@android:color/white"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/photo_lbl" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="12sp"
+            android:textColor="#55AA55" android:gravity="center" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Tek Dokanus Kisayolu" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#CC0066" android:layout_marginBottom="8dp"/>
+        <Spinner android:id="@+id/sc_spin" android:layout_width="match_parent"
+            android:layout_height="52dp" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Mesaj" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="#CC0066" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/edit_msg" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Hello Kitty"
+            android:padding="12dp" android:inputType="text" android:layout_marginBottom="16dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Saati goster" android:textSize="14sp"/>
+            <Switch android:id="@+id/sw_clock" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:checked="true"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Mesaji goster" android:textSize="14sp"/>
+            <Switch android:id="@+id/sw_msg" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:checked="true"/>
+        </LinearLayout>
+        <Button android:id="@+id/btn_save" android:layout_width="match_parent"
+            android:layout_height="60dp" android:text="Kaydet" android:textSize="17sp"
+            android:textStyle="bold" android:backgroundTint="#FF1493"
+            android:textColor="@android:color/white" android:layout_marginBottom="32dp"/>
+    </LinearLayout>
+</ScrollView>

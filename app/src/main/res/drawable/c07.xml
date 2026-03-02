@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="220dp"
+    android:viewportWidth="200" android:viewportHeight="220">
+    <path android:fillColor="#FFFFFF" android:pathData="M50,148 Q38,175 55,200 Q75,220 100,220 Q125,220 145,200 Q162,175 150,148 Q125,165 100,165 Q75,165 50,148Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60,155 Q60,190 80,202 Q100,210 120,202 Q140,190 140,155 Q115,168 100,168 Q85,168 60,155Z"/>
+    <ellipse cx="55" cy="52" rx="18" ry="20" fill="#FFFFFF"/><ellipse cx="145" cy="52" rx="18" ry="20" fill="#FFFFFF"/><ellipse cx="55" cy="52" rx="10" ry="12" fill="#FFB7D5"/><ellipse cx="145" cy="52" rx="10" ry="12" fill="#FFB7D5"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M38,100 A62,60 0 1,0 162,100 A62,60 0 1,0 38,100Z"/>
+    
+    <circle cx="80" cy="100" r="9" fill="#1A1A2E"/><circle cx="120" cy="100" r="9" fill="#1A1A2E"/><circle cx="83" cy="97" r="3" fill="white"/><circle cx="123" cy="97" r="3" fill="white"/>
+    <ellipse cx="100" cy="115" rx="5" ry="3.5" fill="#FFCC00"/>
+    <line x1="30" y1="110" x2="78" y2="113" stroke="#CCCCCC" stroke-width="1.5" stroke-linecap="round"/><line x1="30" y1="118" x2="78" y2="117" stroke="#CCCCCC" stroke-width="1.5" stroke-linecap="round"/><line x1="122" y1="113" x2="170" y2="110" stroke="#CCCCCC" stroke-width="1.5" stroke-linecap="round"/><line x1="122" y1="117" x2="170" y2="118" stroke="#CCCCCC" stroke-width="1.5" stroke-linecap="round"/>
+    <path android:fillColor="#44FFB7D5" android:pathData="M58,120 A14,9 0 1,0 86,120 A14,9 0 1,0 58,120Z"/>
+    <path android:fillColor="#44FFB7D5" android:pathData="M114,120 A14,9 0 1,0 142,120 A14,9 0 1,0 114,120Z"/>
+    <text x="148" y="55" font-size="14" fill="#A8D8EA">&#x2665;</text>
+</vector>

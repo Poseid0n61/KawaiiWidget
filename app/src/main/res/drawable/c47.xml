@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="220dp"
+    android:viewportWidth="200" android:viewportHeight="220">
+    <path android:fillColor="#5DBB63" android:pathData="M50,148 Q38,175 55,200 Q75,220 100,220 Q125,220 145,200 Q162,175 150,148 Q125,165 100,165 Q75,165 50,148Z"/>
+    <path android:fillColor="#5DBB63" android:pathData="M60,155 Q60,190 80,202 Q100,210 120,202 Q140,190 140,155 Q115,168 100,168 Q85,168 60,155Z"/>
+    <circle cx="76" cy="55" r="22" fill="#5DBB63"/><circle cx="124" cy="55" r="22" fill="#5DBB63"/><circle cx="76" cy="55" r="18" fill="white"/><circle cx="124" cy="55" r="18" fill="white"/><circle cx="76" cy="55" r="9" fill="#1A3300"/><circle cx="124" cy="55" r="9" fill="#1A3300"/><circle cx="79" cy="51" r="3" fill="white"/><circle cx="127" cy="51" r="3" fill="white"/>
+    <path android:fillColor="#5DBB63" android:pathData="M38,100 A62,60 0 1,0 162,100 A62,60 0 1,0 38,100Z"/>
+    
+    
+    <ellipse cx="93" cy="95" rx="4" ry="2" fill="#3D8C40"/><ellipse cx="107" cy="95" rx="4" ry="2" fill="#3D8C40"/>
+    
+    <path android:fillColor="#44FFB7D5" android:pathData="M58,120 A14,9 0 1,0 86,120 A14,9 0 1,0 58,120Z"/>
+    <path android:fillColor="#44FFB7D5" android:pathData="M114,120 A14,9 0 1,0 142,120 A14,9 0 1,0 114,120Z"/>
+    <text x="148" y="55" font-size="14" fill="#3D9940">&#x2665;</text>
+</vector>

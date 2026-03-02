@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:gravity="center" android:padding="3dp">
+    <LinearLayout android:id="@+id/char_card" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"
+        android:gravity="center" android:padding="6dp" android:background="@drawable/ib">
+        <ImageView android:id="@+id/char_img" android:layout_width="56dp"
+            android:layout_height="56dp" android:scaleType="fitCenter"/>
+        <TextView android:id="@+id/char_name" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="8sp"
+            android:textColor="#FF1493" android:textStyle="bold"
+            android:gravity="center" android:maxLines="2" android:layout_marginTop="2dp"/>
+        <TextView android:id="@+id/char_cat" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="7sp"
+            android:textColor="#AA66AA" android:gravity="center"/>
+    </LinearLayout>
+</LinearLayout>
